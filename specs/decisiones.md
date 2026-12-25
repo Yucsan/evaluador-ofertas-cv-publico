@@ -11,6 +11,8 @@ Este archivo es el **índice corto**. Léelo entero al empezar una sesión; abre
 - Modo autónomo de la fase 2 (D40): T16 a T30, T32 y T34 en orden; T31 y T33 las hace Claude en el chat principal.
 - Historial detallado de cada tarea: `specs/historial_estado.md`.
 
+**D56 (2026-12-25), demo pública:** web con respuestas grabadas en GitHub Pages y prueba con una oferta por issue ([demo.md](demo.md)). Con 4 núcleos y sin GPU, `qwen3.5:9b` tarda entre 51 y 100 s por oferta en GitHub Actions.
+
 ## Archivos
 
 | Archivo | Contenido |

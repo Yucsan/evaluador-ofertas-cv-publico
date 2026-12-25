@@ -26,3 +26,8 @@ __pycache__/
 # Web
 node_modules/
 dist/
+dist-demo/
+
+# Demo web: documentos generados con datos ficticios
+!web/demo/publico/archivos/*.pdf
+!web/demo/publico/archivos/*.docx

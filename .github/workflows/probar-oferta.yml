@@ -1,0 +1,54 @@
+name: Probar con una oferta
+
+# Demo (specs/demo.md): evalúa la oferta pegada en una issue y responde en un comentario.
+# El cuerpo de la issue es de un desconocido: solo viaja en una variable de entorno, nunca dentro de un comando.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  evaluar:
+    if: startsWith(github.event.issue.title, '[demo]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency: # una por usuario a la vez
+      group: probar-${{ github.event.issue.user.login }}
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NUMERO: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -e .
+
+      - name: Instalar Ollama y descargar el modelo
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf localhost:11434/api/version && break; sleep 1; done
+          ollama pull qwen3.5:9b
+
+      - name: Evaluar
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python backend/scripts/probar_issue.py comentario.md
+
+      - name: Responder y cerrar
+        run: |
+          gh issue comment "$NUMERO" --body-file comentario.md
+          gh issue close "$NUMERO"
+
+      - name: Avisar si algo falla
+        if: failure()
+        run: gh issue comment "$NUMERO" --body "La evaluación ha fallado. Puedes abrir otra issue para reintentarlo."

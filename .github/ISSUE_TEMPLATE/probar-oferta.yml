@@ -1,0 +1,16 @@
+name: Probar con mi oferta
+description: Evalúa una oferta de empleo contra el perfil inventado de la demo
+title: "[demo] Evaluar mi oferta"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Lo que pegues aquí es público.** No incluyas datos personales tuyos ni de otras personas.
+        La respuesta llega como comentario en unos 3 minutos y la issue se cierra sola.
+  - type: textarea
+    id: oferta
+    attributes:
+      label: Texto de la oferta
+      description: Una sola oferta, entre 100 y 6000 caracteres.
+    validations:
+      required: true

@@ -4,6 +4,13 @@ Evalúa ofertas de empleo contra un perfil profesional y muestra un semáforo (v
 
 > **Estado:** fase 1 terminada. El programa separa las ofertas de un archivo de texto, extrae sus requisitos con el LLM, los compara con el perfil (modo `codigo` o `llm`) y calcula el semáforo. La salida va a la terminal y a dos archivos, JSON y Markdown.
 
+## Pruébalo sin instalar nada
+
+- **[Ver la demo](https://yucsan.github.io/evaluador-ofertas-cv-publico/):** la interfaz web con datos ficticios y respuestas grabadas del modelo.
+- **[Pruébalo con tu oferta](https://github.com/Yucsan/evaluador-ofertas-cv-publico/issues/new?template=probar-oferta.yml):** abre una issue con el texto de una oferta y GitHub Actions la evalúa con el modelo real contra el perfil inventado (unos 3 minutos; lo que pegues es público).
+
+Cómo están hechas: [`specs/demo.md`](specs/demo.md).
+
 ## Qué hace
 
 1. **Separar.** Lee un `.txt` con varias ofertas y las separa por su cabecera, sin IA. Descarta las vacías y las duplicadas, y avisa de las que parecen cortadas.

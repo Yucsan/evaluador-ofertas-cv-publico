@@ -1,0 +1,15 @@
+.aviso-demo {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid #b7791f;
+  background: #fff8e6;
+  color: #3d2c00;
+  text-align: center;
+}
+.aviso-demo p {
+  margin: 0.15rem 0;
+}
+.aviso-demo a {
+  color: #1d4ed8;
+  font-weight: 600;
+}
