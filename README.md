@@ -11,6 +11,14 @@ Evalúa ofertas de empleo contra un perfil profesional y muestra un semáforo (v
 
 Cómo están hechas: [`specs/demo.md`](specs/demo.md).
 
+![Demo: ofertas evaluadas con su semáforo y puntuación](docs/capturas/demo-resultados.jpg)
+
+*Ofertas evaluadas, con su semáforo. Datos ficticios.*
+
+![Demo: oferta con los requisitos resaltados, la carta generada y los avisos del guardián](docs/capturas/demo-revision.jpg)
+
+*Revisión: requisitos resaltados en la oferta, carta generada y avisos del guardián de veracidad. Datos ficticios.*
+
 ## Qué hace
 
 1. **Separar.** Lee un `.txt` con varias ofertas y las separa por su cabecera, sin IA. Descarta las vacías y las duplicadas, y avisa de las que parecen cortadas.
