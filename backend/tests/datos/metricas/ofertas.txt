@@ -1,0 +1,35 @@
+Ofertas ficticias para los tests de métricas de extracción (T08). Empresas inventadas.
+
+=== EMPRESA: Brezomar Software ===
+URL: https://empleo.brezomar.example/ofertas/11
+
+Desarrollador/a Python
+Brezomar Software
+Buscamos una persona para nuestro equipo de producto en Teruel.
+Requisitos:
+- 3 años de experiencia con Python.
+- Conocimientos de Django y PostgreSQL.
+- Inglés nivel B2.
+Se valorará:
+- Experiencia con Docker.
+- Carné de conducir B.
+
+=== EMPRESA: Cardelia Consultores ===
+
+Analista de Datos
+Cardelia Consultores
+Funciones: preparar informes semanales y mantener cuadros de mando.
+Requisitos: dominio de SQL; grado en Estadística o Matemáticas.
+Valorable: certificación PL-300.
+
+=== EMPRESA: Orvalle Redes ===
+
+Administrador/a de Redes
+Orvalle Redes
+Requisitos: experiencia con routers y switches; CCNA.
+
+=== EMPRESA: Tesmira Textil ===
+
+Técnico/a de Sistemas
+Tesmira Textil
+Requisitos: experiencia con Linux; disponibilidad para viajar.

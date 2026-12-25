@@ -1,0 +1,19 @@
+Desarrollador/a Backend Python
+Lácteos Imaginarios del Norte S.L.
+Valdeficticia (híbrido)
+Promocionado
+12 personas han hecho clic en Solicitar
+Solicitud sencilla
+
+Acerca del empleo
+En Lácteos Imaginarios del Norte buscamos una persona para reforzar el equipo de datos de nuestra planta ficticia.
+
+Requisitos:
+- 3+ años de experiencia con Python
+- Experiencia con   bases de datos SQL
+- Inglés nivel B2
+
+Se valorará:
+- Conocimientos de Docker
+
+Conoce al equipo de contratación

@@ -1,0 +1,28 @@
+# Datos personales: nunca en este repositorio (van en el repo privado de datos)
+perfil.yaml
+!backend/tests/**/perfil.yaml
+!data/ejemplos/perfil_ejemplo.yaml
+data/privado/
+resultados/
+ofertas_test/
+*.pdf
+*.docx
+
+# Secretos y configuración local
+.env
+.env.*
+.claude/settings.local.json
+# Rutas locales de abrir.bat
+abrir.local.txt
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Web
+node_modules/
+dist/

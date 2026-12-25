@@ -1,0 +1,6 @@
+=== EMPRESA: Nubaria Datos ===
+Desarrollador Python en Nubaria Datos.
+----------
+Requisitos: experiencia con APIs.
+=== EMPRESA: Veltrana Labs ===
+Analista de datos en Veltrana Labs.

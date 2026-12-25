@@ -1,0 +1,10 @@
+=== EMPRESA: Acme ===
+URL: https://empleo.example.com/ofertas/101
+
+Acme Soluciones busca una persona desarrolladora backend para su oficina de Valencia.
+Requisitos: tres años de experiencia con Python, conocimientos de SQL y Docker, y nivel B2 de inglés.
+Se valorará experiencia con Django y con pruebas automatizadas.
+Ofrecemos contrato indefinido, horario flexible y teletrabajo dos días por semana.
+
+=== EMPRESA: Brumaria ===
+Brumaria busca técnico de soporte. Texto breve.

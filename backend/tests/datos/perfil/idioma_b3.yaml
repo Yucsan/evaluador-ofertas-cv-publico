@@ -1,0 +1,6 @@
+# CP-38: B3 no existe en la escala MCER.
+idiomas:
+  - id: ingles
+    nombre: Inglés
+    evidencia: Certificado ficticio
+    nivel: B3

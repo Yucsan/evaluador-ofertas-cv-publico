@@ -1,0 +1,23 @@
+archivo_ofertas: ofertas.txt
+ofertas:
+  - numero: 1
+    empresa: Ferrolán Sistemas
+    puesto: ""
+    requisitos:
+      - cita: "Windows Server"
+        tipo: obligatoria
+        categoria: tecnologia
+      - cita: "Nivel B1 de inglés"
+        tipo: deseable
+        categoria: idiomas
+      - cita: "Carné de conducir B"
+        tipo: deseable
+        categoria: otro
+        nota: campo que no existe
+  - numero: 2
+    empresa: Quintavera Logística
+    puesto: ""
+    requisitos:
+      - cita: "no está en la oferta"
+        tipo: obligatorio
+        categoria: otro

@@ -1,0 +1,231 @@
+# Perfil ficticio para los tests de CV adaptado (T22). Datos inventados.
+contacto:
+  nombre: Marta Ejemplo Quiroga
+  email: marta@ejemplo.invalid
+  ciudad: Ciudad Ficticia
+tecnologias:
+  - id: java
+    nombre: Java
+    evidencia: Uso ficticio de Java
+    nivel: basico
+  - id: sql
+    nombre: SQL
+    evidencia: Uso ficticio de SQL
+    nivel: intermedio
+  - id: docker
+    nombre: Docker
+    evidencia: Uso ficticio de Docker
+    nivel: intermedio
+  - id: git
+    nombre: Git
+    evidencia: Uso ficticio de Git
+    nivel: avanzado
+  - id: linux
+    nombre: Linux
+    evidencia: Uso ficticio de Linux
+    nivel: intermedio
+  - id: kotlin
+    nombre: Kotlin
+    evidencia: Uso ficticio de Kotlin
+    nivel: basico
+  - id: rust
+    nombre: Rust
+    evidencia: Uso ficticio de Rust
+    nivel: basico
+  - id: redis
+    nombre: Redis
+    evidencia: Uso ficticio de Redis
+    nivel: basico
+  - id: kafka
+    nombre: Kafka
+    evidencia: Uso ficticio de Kafka
+    nivel: basico
+  - id: django
+    nombre: Django
+    evidencia: Uso ficticio de Django
+    nivel: intermedio
+  - id: flask
+    nombre: Flask
+    evidencia: Uso ficticio de Flask
+    nivel: basico
+  - id: react
+    nombre: React
+    evidencia: Uso ficticio de React
+    nivel: basico
+  - id: vue
+    nombre: Vue
+    evidencia: Uso ficticio de Vue
+    nivel: basico
+  - id: angular
+    nombre: Angular
+    evidencia: Uso ficticio de Angular
+    nivel: basico
+  - id: nginx
+    nombre: Nginx
+    evidencia: Uso ficticio de Nginx
+    nivel: basico
+  - id: terraform
+    nombre: Terraform
+    evidencia: Uso ficticio de Terraform
+    nivel: basico
+  - id: ansible
+    nombre: Ansible
+    evidencia: Uso ficticio de Ansible
+    nivel: basico
+  - id: bash
+    nombre: Bash
+    evidencia: Uso ficticio de Bash
+    nivel: intermedio
+  - id: mongodb
+    nombre: MongoDB
+    evidencia: Uso ficticio de MongoDB
+    nivel: basico
+  - id: python
+    nombre: Python
+    evidencia: Uso ficticio de Python
+    nivel: basico
+experiencia:
+  - id: exp-gamma
+    nombre: Técnico en Gamma
+    puesto: Técnico de sistemas
+    empresa: Gamma Ficticia
+    desde: 2008-01
+    hasta: 2012-06
+    evidencia: Contrato ficticio
+    tareas:
+      - Soporte a usuarios de la oficina.
+  - id: exp-alfa
+    nombre: Desarrollador en Alfa
+    puesto: Desarrollador
+    empresa: Alfa Ficticia
+    desde: 2022-01
+    hasta: ""
+    evidencia: Contrato ficticio
+    tareas:
+      - Mantenimiento de informes internos.
+      - Automatización de procesos con Python.
+      - Reuniones semanales con el equipo.
+      - Scripts en Python para validar datos.
+      - Atención a incidencias de usuarios.
+      - Formación a compañeros nuevos.
+  - id: exp-beta
+    nombre: Analista en Beta
+    puesto: Analista
+    empresa: Beta Ficticia SL
+    desde: 2016-03
+    hasta: 2019-12
+    evidencia: Contrato ficticio
+    tareas:
+      - Informes mensuales de ventas.
+      - Revisión de hojas de cálculo.
+proyectos:
+  - id: proy-1
+    nombre: Proyecto ficticio 1
+    evidencia: Repositorio ficticio 1
+    descripcion: Descripción del proyecto ficticio 1.
+    tecnologias: [java]
+    anio: 2019
+  - id: proy-2
+    nombre: Proyecto ficticio 2
+    evidencia: Repositorio ficticio 2
+    descripcion: Descripción del proyecto ficticio 2.
+    tecnologias: [java]
+    anio: 2020
+  - id: proy-3
+    nombre: Proyecto ficticio 3
+    evidencia: Repositorio ficticio 3
+    descripcion: Descripción del proyecto ficticio 3.
+    tecnologias: [java]
+    anio: 2021
+  - id: proy-4
+    nombre: Proyecto ficticio 4
+    evidencia: Repositorio ficticio 4
+    descripcion: Descripción del proyecto ficticio 4.
+    tecnologias: [java]
+    anio: 2022
+  - id: proy-5
+    nombre: Proyecto ficticio 5
+    evidencia: Repositorio ficticio 5
+    descripcion: Descripción del proyecto ficticio 5.
+    tecnologias: [java]
+    anio: 2023
+formacion:
+  - id: form-1
+    nombre: Título 1
+    evidencia: Diploma ficticio 1
+    titulo: Grado ficticio 1
+    centro: Universidad Ficticia 1
+    anio: 2010
+  - id: form-2
+    nombre: Título 2
+    evidencia: Diploma ficticio 2
+    titulo: Grado ficticio 2
+    centro: Universidad Ficticia 2
+    anio: 2015
+idiomas:
+  - id: ingles
+    nombre: Inglés
+    evidencia: Certificado ficticio
+    nivel: B2
+  - id: gallego
+    nombre: Gallego
+    evidencia: Hablante ficticio
+    nivel: nativo
+certificaciones:
+  - id: cert-1
+    nombre: Certificación ficticia 1
+    evidencia: Diploma ficticio 1
+    emisor: Emisor Ficticio
+    anio: 2015
+  - id: cert-2
+    nombre: Certificación ficticia 2
+    evidencia: Diploma ficticio 2
+    emisor: Emisor Ficticio
+    anio: 2016
+  - id: cert-3
+    nombre: Certificación ficticia 3
+    evidencia: Diploma ficticio 3
+    emisor: Emisor Ficticio
+    anio: 2017
+  - id: cert-4
+    nombre: Certificación ficticia 4
+    evidencia: Diploma ficticio 4
+    emisor: Emisor Ficticio
+    anio: 2018
+  - id: cert-5
+    nombre: Certificación ficticia 5
+    evidencia: Diploma ficticio 5
+    emisor: Emisor Ficticio
+    anio: 2019
+  - id: cert-6
+    nombre: Certificación ficticia 6
+    evidencia: Diploma ficticio 6
+    emisor: Emisor Ficticio
+    anio: 2020
+  - id: cert-7
+    nombre: Certificación ficticia 7
+    evidencia: Diploma ficticio 7
+    emisor: Emisor Ficticio
+    anio: 2021
+competencias:
+  - id: comp-1
+    nombre: Competencia ficticia 1
+    evidencia: Observación ficticia 1
+  - id: comp-2
+    nombre: Competencia ficticia 2
+    evidencia: Observación ficticia 2
+  - id: comp-3
+    nombre: Competencia ficticia 3
+    evidencia: Observación ficticia 3
+  - id: comp-4
+    nombre: Competencia ficticia 4
+    evidencia: Observación ficticia 4
+  - id: comp-5
+    nombre: Competencia ficticia 5
+    evidencia: Observación ficticia 5
+  - id: comp-6
+    nombre: Competencia ficticia 6
+    evidencia: Observación ficticia 6
+  - id: comp-7
+    nombre: Competencia ficticia 7
+    evidencia: Observación ficticia 7

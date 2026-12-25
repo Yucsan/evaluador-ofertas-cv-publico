@@ -1,0 +1,21 @@
+archivo_ofertas: ofertas.txt
+ofertas:
+  - numero: 1
+    empresa: Ferrolán Sistemas
+    puesto: "Técnico/a de Soporte Informático"
+    requisitos:
+      - cita: "Windows Server"
+        tipo: obligatorio
+        categoria: tecnologia
+      # Errata: en la oferta pone "Active Directory".
+      - cita: "Active Directori"
+        tipo: obligatorio
+        categoria: tecnologia
+  - numero: 2
+    empresa: Quintavera Logística
+    puesto: ""
+    requisitos:
+      # Esta cita es de la oferta 1, no de la 2.
+      - cita: "Nivel B1 de inglés"
+        tipo: deseable
+        categoria: idioma

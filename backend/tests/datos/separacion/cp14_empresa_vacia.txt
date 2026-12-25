@@ -1,0 +1,11 @@
+=== EMPRESA: ===
+Acme Soluciones busca una persona desarrolladora backend para su oficina de Valencia.
+Requisitos: tres años de experiencia con Python, conocimientos de SQL y Docker, y nivel B2 de inglés.
+Se valorará experiencia con Django y con pruebas automatizadas.
+Ofrecemos contrato indefinido, horario flexible y teletrabajo dos días por semana.
+
+=== EMPRESA: Brumaria ===
+Brumaria Software selecciona un perfil de soporte técnico para su equipo de Zaragoza.
+Funciones: atención a usuarios, instalación de equipos y mantenimiento de la red interna.
+Requisitos: ciclo formativo de grado superior en informática y carné de conducir.
+Se valorará conocimiento de Linux y de herramientas de inventario. Jornada completa.

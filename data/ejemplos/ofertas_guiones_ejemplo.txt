@@ -1,0 +1,20 @@
+Desarrollador/a Backend Python
+
+En Lumivex Analítica buscamos una persona para nuestro equipo de datos.
+Requisitos:
+- Al menos 2 años de experiencia con Python.
+- Conocimientos de SQL y de APIs REST.
+- Inglés nivel B2.
+Se valorará experiencia con Docker.
+Contrato indefinido y modalidad híbrida en Valverde de Arriba.
+--------------
+URL: https://empleo.tecnorrio.example/ofertas/77
+Técnico/a de soporte
+
+Tecnorrío Sistemas busca un perfil de soporte para sus clientes.
+Requisitos:
+- Formación Profesional de grado superior en informática.
+- Experiencia con Linux y redes.
+- Carné de conducir B.
+Se valorará conocimiento de scripting en Bash.
+Jornada completa, con formación a cargo de la empresa.

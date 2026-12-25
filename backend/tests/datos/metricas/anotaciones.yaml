@@ -1,0 +1,48 @@
+# Anotaciones ficticias para los tests de métricas (T08). Los valores esperados
+# están calculados a mano en test_evaluacion.py.
+archivo_ofertas: ofertas.txt
+ofertas:
+  - numero: 1
+    empresa: Brezomar Software
+    puesto: "Desarrollador/a Python"
+    requisitos:
+      - cita: "3 años de experiencia con Python"
+        tipo: obligatorio
+        categoria: experiencia
+      - cita: "Conocimientos de Django y PostgreSQL"
+        tipo: obligatorio
+        categoria: tecnologia
+      - cita: "Inglés nivel B2"
+        tipo: obligatorio
+        categoria: idioma
+      - cita: "Experiencia con Docker"
+        tipo: deseable
+        categoria: tecnologia
+  - numero: 2
+    empresa: Cardelia Consultores
+    puesto: "Analista de Datos"
+    requisitos:
+      - cita: "dominio de SQL"
+        tipo: obligatorio
+        categoria: tecnologia
+      - cita: "grado en Estadística o Matemáticas"
+        tipo: obligatorio
+        categoria: formacion
+      - cita: "certificación PL-300"
+        tipo: deseable
+        categoria: certificacion
+  # Sin anotar todavía: se excluye de las métricas y no se extrae.
+  - numero: 3
+    empresa: Orvalle Redes
+    puesto: ''
+    requisitos: []
+  - numero: 4
+    empresa: Tesmira Textil
+    puesto: "Técnico/a de Sistemas"
+    requisitos:
+      - cita: "experiencia con Linux"
+        tipo: obligatorio
+        categoria: experiencia
+      - cita: "disponibilidad para viajar"
+        tipo: deseable
+        categoria: otro

@@ -1,0 +1,256 @@
+{
+  "fecha": "2026-12-14T10:00:00",
+  "modelo": "modelo-falso",
+  "modo_comparacion": "codigo",
+  "perfil": "perfil_a.yaml",
+  "config": {
+    "umbral_verde": 70,
+    "umbral_ambar": 40,
+    "valor_parcial": 0.5,
+    "max_huecos_verde": 1,
+    "categorias_eliminatorias": [
+      "idioma"
+    ]
+  },
+  "separacion": {
+    "ofertas": [
+      {
+        "numero": 1,
+        "empresa": "Roja SL",
+        "url": "https://roja.example/1",
+        "texto": "Oferta de Roja SL. Se pide Python y Java.",
+        "avisos": []
+      },
+      {
+        "numero": 2,
+        "empresa": "Ambar SA",
+        "url": "https://ambar.example/2",
+        "texto": "Oferta de Ambar SA. Se pide Python y Java.",
+        "avisos": []
+      },
+      {
+        "numero": 3,
+        "empresa": "Verde Baja SL",
+        "url": "https://verde-baja.example/3",
+        "texto": "Oferta de Verde Baja SL. Se pide Python y Java.",
+        "avisos": []
+      },
+      {
+        "numero": 4,
+        "empresa": "Gris SL",
+        "url": "https://gris.example/4",
+        "texto": "Oferta de Gris SL. Se pide Python y Java.",
+        "avisos": []
+      },
+      {
+        "numero": 5,
+        "empresa": "Verde Alta SA",
+        "url": "https://verde-alta.example/5",
+        "texto": "Oferta de Verde Alta SA. Se pide Python y Java.",
+        "avisos": []
+      }
+    ],
+    "descartadas": [],
+    "avisos_generales": []
+  },
+  "ofertas": [
+    {
+      "comparada": {
+        "extraida": {
+          "oferta": {
+            "numero": 1,
+            "empresa": "Roja SL",
+            "url": "https://roja.example/1",
+            "texto": "Oferta de Roja SL. Se pide Python y Java.",
+            "avisos": []
+          },
+          "estado": "extraida",
+          "motivo": null,
+          "puesto": "Desarrollador",
+          "requisitos": [],
+          "avisos": [],
+          "modelo": "modelo-falso",
+          "intentos": 1
+        },
+        "estado": "comparada",
+        "motivo": null,
+        "requisitos": [
+          {
+            "requisito": {
+              "cita": "Go",
+              "tipo": "obligatorio",
+              "categoria": "tecnologia"
+            },
+            "estado": "hueco",
+            "ids": [],
+            "justificacion": "Justificación ficticia.",
+            "candidatos": [],
+            "avisos": []
+          }
+        ],
+        "modo": "codigo"
+      },
+      "color": "rojo",
+      "puntuacion": 20,
+      "puntuacion_deseables": null,
+      "eliminatorios": []
+    },
+    {
+      "comparada": {
+        "extraida": {
+          "oferta": {
+            "numero": 2,
+            "empresa": "Ambar SA",
+            "url": "https://ambar.example/2",
+            "texto": "Oferta de Ambar SA. Se pide Python y Java.",
+            "avisos": []
+          },
+          "estado": "extraida",
+          "motivo": null,
+          "puesto": "Desarrollador",
+          "requisitos": [],
+          "avisos": [],
+          "modelo": "modelo-falso",
+          "intentos": 1
+        },
+        "estado": "comparada",
+        "motivo": null,
+        "requisitos": [
+          {
+            "requisito": {
+              "cita": "Python",
+              "tipo": "obligatorio",
+              "categoria": "tecnologia"
+            },
+            "estado": "cumple",
+            "ids": [
+              "python"
+            ],
+            "justificacion": "Justificación ficticia.",
+            "candidatos": [],
+            "avisos": []
+          }
+        ],
+        "modo": "codigo"
+      },
+      "color": "ambar",
+      "puntuacion": 55,
+      "puntuacion_deseables": null,
+      "eliminatorios": []
+    },
+    {
+      "comparada": {
+        "extraida": {
+          "oferta": {
+            "numero": 3,
+            "empresa": "Verde Baja SL",
+            "url": "https://verde-baja.example/3",
+            "texto": "Oferta de Verde Baja SL. Se pide Python y Java.",
+            "avisos": []
+          },
+          "estado": "extraida",
+          "motivo": null,
+          "puesto": "Desarrollador",
+          "requisitos": [],
+          "avisos": [],
+          "modelo": "modelo-falso",
+          "intentos": 1
+        },
+        "estado": "comparada",
+        "motivo": null,
+        "requisitos": [
+          {
+            "requisito": {
+              "cita": "Python",
+              "tipo": "obligatorio",
+              "categoria": "tecnologia"
+            },
+            "estado": "cumple",
+            "ids": [
+              "python"
+            ],
+            "justificacion": "Justificación ficticia.",
+            "candidatos": [],
+            "avisos": []
+          }
+        ],
+        "modo": "codigo"
+      },
+      "color": "verde",
+      "puntuacion": 75,
+      "puntuacion_deseables": null,
+      "eliminatorios": []
+    },
+    {
+      "comparada": {
+        "extraida": {
+          "oferta": {
+            "numero": 4,
+            "empresa": "Gris SL",
+            "url": "https://gris.example/4",
+            "texto": "Oferta de Gris SL. Se pide Python y Java.",
+            "avisos": []
+          },
+          "estado": "extraida",
+          "motivo": null,
+          "puesto": "Desarrollador",
+          "requisitos": [],
+          "avisos": [],
+          "modelo": "modelo-falso",
+          "intentos": 1
+        },
+        "estado": "comparada",
+        "motivo": null,
+        "requisitos": [],
+        "modo": "codigo"
+      },
+      "color": "gris",
+      "puntuacion": null,
+      "puntuacion_deseables": null,
+      "eliminatorios": []
+    },
+    {
+      "comparada": {
+        "extraida": {
+          "oferta": {
+            "numero": 5,
+            "empresa": "Verde Alta SA",
+            "url": "https://verde-alta.example/5",
+            "texto": "Oferta de Verde Alta SA. Se pide Python y Java.",
+            "avisos": []
+          },
+          "estado": "extraida",
+          "motivo": null,
+          "puesto": "Desarrollador",
+          "requisitos": [],
+          "avisos": [],
+          "modelo": "modelo-falso",
+          "intentos": 1
+        },
+        "estado": "comparada",
+        "motivo": null,
+        "requisitos": [
+          {
+            "requisito": {
+              "cita": "Python",
+              "tipo": "obligatorio",
+              "categoria": "tecnologia"
+            },
+            "estado": "cumple",
+            "ids": [
+              "python"
+            ],
+            "justificacion": "Justificación ficticia.",
+            "candidatos": [],
+            "avisos": []
+          }
+        ],
+        "modo": "codigo"
+      },
+      "color": "verde",
+      "puntuacion": 95,
+      "puntuacion_deseables": null,
+      "eliminatorios": []
+    }
+  ]
+}

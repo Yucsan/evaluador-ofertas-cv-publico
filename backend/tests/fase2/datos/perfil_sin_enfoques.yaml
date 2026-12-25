@@ -1,0 +1,147 @@
+# Perfil de ejemplo para la demo (RF-18). TODO ES INVENTADO: la persona, las
+# empresas, los centros, los proyectos y los certificados no existen.
+# Encaja solo en parte con data/ejemplos/ofertas_ejemplo.txt, para que la demo
+# muestre los tres estados: cumple, parcial y hueco.
+#
+# Cada elemento lleva `id` (único en todo el perfil), `nombre`, `alias`
+# (opcional) y `evidencia` (obligatoria: de dónde sale el dato).
+# Solo se apunta lo que se tiene; lo que falta sale como hueco.
+
+# Datos de la cabecera de la carta y del CV (opcional, sin evidencia).
+contacto:
+  nombre: Lucía Ferrer Ortega
+  titular: Programadora junior de datos
+  email: lucia.ferrer@ejemplo.invalid
+  telefono: "+34 600 000 000"
+  ciudad: Valdeolmo
+  linkedin: https://linkedin.example/in/lucia-ferrer-ficticia
+  github: https://github.example/lucia-ferrer-ficticia
+
+tecnologias:
+  - id: python
+    area: programacion
+    nombre: Python
+    alias: [python3]
+    evidencia: Proyecto personal "huerto-sensores" (repositorio de ejemplo) y puesto en Almendral Datos
+    nivel: avanzado
+    anios: 2
+  - id: pandas
+    area: datos
+    nombre: pandas
+    evidencia: Proyecto personal "huerto-sensores", limpieza de lecturas de sensores
+    nivel: intermedio
+    anios: 1.5
+  - id: sql
+    area: bases_de_datos
+    nombre: SQL
+    alias: [MySQL]
+    evidencia: Módulo de Bases de Datos del CFGS DAM y consultas diarias en Almendral Datos
+    nivel: intermedio
+    anios: 2
+  - id: git
+    area: despliegue
+    nombre: Git
+    alias: [GitHub]
+    evidencia: Control de versiones en todos los proyectos del ciclo y en Almendral Datos
+    nivel: intermedio
+    anios: 3
+  - id: docker
+    area: despliegue
+    nombre: Docker
+    evidencia: Despliegue del proyecto final del ciclo con Docker Compose
+    nivel: basico
+    anios: 0.5
+  - id: fastapi
+    area: web
+    nombre: FastAPI
+    evidencia: API REST del proyecto final del ciclo
+    nivel: basico
+  - id: linux
+    area: despliegue
+    nombre: Linux
+    alias: [Ubuntu]
+    evidencia: Administración del servidor de pruebas en Almendral Datos
+    nivel: intermedio
+    anios: 2
+
+experiencia:
+  - id: exp-ferrovinto
+    nombre: Desarrollo de aplicaciones en prácticas
+    evidencia: Convenio de prácticas del ciclo con Ferrovinto Digital
+    puesto: Desarrollador en prácticas
+    empresa: Ferrovinto Digital
+    desde: "2023-03"
+    hasta: "2023-06"
+    tareas:
+      - Pruebas automatizadas de una aplicación interna
+      - Corrección de errores en formularios web
+  - id: exp-almendral
+    nombre: Programación de procesos de datos
+    evidencia: Contrato actual en Almendral Datos
+    puesto: Programador junior de datos
+    empresa: Almendral Datos
+    desde: "2024-01"
+    hasta:
+    tareas:
+      - Scripts de Python para cargar y limpiar datos de clientes
+      - Consultas SQL e informes semanales
+      - Mantenimiento del servidor Linux de pruebas
+  - id: exp-reposicion
+    nombre: Reposición en un supermercado
+    evidencia: Contrato de verano en Supermercados Ficticios del Valle
+    puesto: Reponedora
+    empresa: Supermercados Ficticios del Valle
+    desde: "2019-06"
+    hasta: "2019-09"
+    otra: true  # otros sectores: sale en «Otras experiencias», en una línea
+
+proyectos:
+  - id: proy-huerto
+    nombre: huerto-sensores
+    evidencia: Repositorio personal de ejemplo "huerto-sensores"
+    descripcion: Recogida y limpieza de lecturas de sensores de humedad de un huerto, con informes semanales.
+    tecnologias: [python, pandas]
+    url: https://github.example/lucia-ferrer-ficticia/huerto-sensores
+    anio: 2023
+    mes: 9
+  - id: proy-final-dam
+    nombre: Gestor de reservas del ciclo
+    evidencia: Proyecto final del CFGS DAM, desarrollado en un equipo de cuatro personas
+    descripcion: API REST de reservas desplegada con Docker Compose, con base de datos SQL.
+    tecnologias: [fastapi, docker, sql]
+    anio: 2023
+
+formacion:
+  - id: fp-dam
+    nombre: CFGS Desarrollo de Aplicaciones Multiplataforma
+    alias: [DAM]
+    evidencia: Título oficial de Técnico Superior
+    titulo: Técnico Superior en Desarrollo de Aplicaciones Multiplataforma
+    centro: IES Ficticio Río Claro
+    anio: 2023
+
+idiomas:
+  - id: espanol
+    nombre: Español
+    evidencia: Lengua materna
+    nivel: nativo
+  - id: ingles
+    nombre: Inglés
+    evidencia: Certificado B1 de la Escuela de Idiomas Ficticia Albar
+    nivel: B1
+
+certificaciones:
+  - id: cert-sql
+    nombre: Fundamentos de bases de datos relacionales
+    evidencia: Certificado de curso en línea de Academia Nubaria (ficticia)
+    emisor: Academia Nubaria
+    anio: 2023
+
+competencias:
+  - id: carne-b
+    nombre: Carné de conducir B
+    alias: [carnet de conducir B]
+    evidencia: Permiso de conducir en vigor
+  - id: trabajo-equipo
+    nombre: Trabajo en equipo
+    evidencia: Proyecto final del ciclo desarrollado en un equipo de cuatro personas

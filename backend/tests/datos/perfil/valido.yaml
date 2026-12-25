@@ -1,0 +1,57 @@
+# Perfil ficticio para los tests (CP-35). Ningún dato es real.
+tecnologias:
+  - id: python
+    nombre: Python
+    alias: [python3, Py]
+    evidencia: Proyecto personal "gestor-recetas" (repositorio de ejemplo)
+    nivel: avanzado
+    anios: 2
+  - id: sql
+    nombre: SQL
+    evidencia: Módulo de Bases de Datos del ciclo formativo
+    nivel: intermedio
+experiencia:
+  - id: exp-ficticia
+    nombre: Desarrollo backend
+    evidencia: Contrato en Empresa Ficticia Uno
+    puesto: Programador junior
+    empresa: Empresa Ficticia Uno
+    desde: 2023-01
+    hasta: 2023-12
+    tareas:
+      - Mantenimiento de servicios REST
+  - id: exp-actual
+    nombre: Soporte de datos
+    evidencia: Puesto actual en Empresa Ficticia Dos
+    puesto: Analista de datos
+    empresa: Empresa Ficticia Dos
+    desde: 2024-01
+    hasta:
+    tareas: []
+formacion:
+  - id: fp-dam
+    nombre: CFGS Desarrollo de Aplicaciones Multiplataforma
+    alias: [DAM]
+    evidencia: Título oficial
+    titulo: Técnico Superior en Desarrollo de Aplicaciones Multiplataforma
+    centro: Instituto Ficticio del Norte
+    anio: 2022
+idiomas:
+  - id: ingles
+    nombre: Inglés
+    evidencia: Certificado B1 de una escuela ficticia
+    nivel: B1
+  - id: espanol
+    nombre: Español
+    evidencia: Lengua materna
+    nivel: nativo
+certificaciones:
+  - id: cert-sql
+    nombre: Fundamentos de SQL
+    evidencia: Certificado de curso en línea
+    emisor: Academia Ficticia
+    anio: 2023
+competencias:
+  - id: carne-b
+    nombre: Carné de conducir B
+    evidencia: Permiso de conducir en vigor

@@ -1,0 +1,339 @@
+# Vocabulario de tecnologías comunes para el guardián de veracidad (RF-44, G3 y G4).
+# Un término por línea; las líneas que empiezan por # se ignoran. Es público y no
+# contiene datos personales. Se compara sin mayúsculas ni tildes, por palabras completas.
+# Lenguajes
+python
+java
+javascript
+typescript
+go
+golang
+rust
+c
+c++
+c#
+php
+ruby
+swift
+kotlin
+scala
+perl
+r
+matlab
+julia
+dart
+lua
+haskell
+elixir
+erlang
+clojure
+groovy
+objective-c
+visual basic
+vb.net
+cobol
+fortran
+assembly
+bash
+powershell
+sql
+pl/sql
+t-sql
+html
+css
+sass
+scss
+less
+solidity
+abap
+apex
+# Frameworks y librerías web
+react
+react native
+angular
+vue
+vue.js
+svelte
+next.js
+nuxt
+gatsby
+jquery
+bootstrap
+tailwind
+node.js
+express
+nestjs
+deno
+django
+flask
+fastapi
+spring
+spring boot
+hibernate
+laravel
+symfony
+codeigniter
+rails
+ruby on rails
+asp.net
+.net
+.net core
+blazor
+flutter
+ionic
+xamarin
+electron
+redux
+webpack
+vite
+graphql
+rest
+grpc
+websocket
+# Datos y bases de datos
+mysql
+postgresql
+postgres
+sqlite
+oracle
+sql server
+mariadb
+mongodb
+redis
+cassandra
+dynamodb
+couchdb
+neo4j
+elasticsearch
+opensearch
+solr
+influxdb
+snowflake
+bigquery
+redshift
+databricks
+hadoop
+spark
+pyspark
+kafka
+rabbitmq
+airflow
+dbt
+nifi
+flink
+hive
+presto
+trino
+clickhouse
+firebase
+supabase
+power bi
+tableau
+looker
+qlik
+excel
+etl
+data warehouse
+# IA y ciencia de datos
+pandas
+numpy
+scipy
+scikit-learn
+tensorflow
+keras
+pytorch
+hugging face
+transformers
+langchain
+langgraph
+llamaindex
+openai
+ollama
+llama
+mistral
+gemini
+chatgpt
+rag
+mlflow
+kubeflow
+opencv
+spacy
+nltk
+xgboost
+lightgbm
+jupyter
+machine learning
+deep learning
+nlp
+computer vision
+llm
+mlops
+# Nube y DevOps
+aws
+azure
+gcp
+google cloud
+amazon web services
+ec2
+s3
+lambda
+cloudformation
+heroku
+vercel
+netlify
+digitalocean
+docker
+kubernetes
+helm
+openshift
+terraform
+ansible
+puppet
+chef
+vagrant
+jenkins
+gitlab ci
+github actions
+circleci
+travis
+argo cd
+prometheus
+grafana
+datadog
+splunk
+kibana
+logstash
+new relic
+nginx
+apache
+tomcat
+iis
+linux
+ubuntu
+debian
+centos
+red hat
+windows server
+unix
+macos
+# Control de versiones y herramientas
+git
+github
+gitlab
+bitbucket
+svn
+mercurial
+jira
+confluence
+trello
+asana
+slack
+postman
+swagger
+openapi
+sonarqube
+maven
+gradle
+npm
+yarn
+pip
+poetry
+conda
+visual studio
+vs code
+intellij
+eclipse
+pycharm
+figma
+photoshop
+illustrator
+sketch
+wordpress
+drupal
+joomla
+magento
+shopify
+prestashop
+salesforce
+sap
+dynamics
+servicenow
+odoo
+# Pruebas
+pytest
+junit
+jest
+mocha
+cypress
+selenium
+playwright
+testng
+cucumber
+jmeter
+vitest
+# Metodologías y conceptos
+scrum
+kanban
+agile
+devops
+ci/cd
+tdd
+bdd
+microservicios
+microservices
+serverless
+oop
+solid
+uml
+itil
+lean
+safe
+# Seguridad y redes
+oauth
+jwt
+saml
+ldap
+keycloak
+okta
+tls
+ssl
+vpn
+owasp
+tcp/ip
+dns
+http
+https
+# Otros
+arduino
+raspberry pi
+unity
+unreal engine
+blender
+autocad
+labview
+plc
+iot
+mqtt
+blockchain
+ethereum
+bluetooth
+android
+ios
+android studio
+xcode
+swiftui
+jetpack compose
+qt
+opengl
+cuda
+fpga
+verilog
+vhdl
+latex
+sharepoint
+power automate
+power apps
+zapier
+n8n
+rpa
+uipath

@@ -1,0 +1,89 @@
+# Perfil ficticio con textos fijos (D50, T45). Datos inventados.
+contacto:
+  nombre: Marta Ejemplo Quiroga
+  email: marta@ejemplo.invalid
+  ciudad: Ciudad Ficticia
+tecnologias:
+  - {id: python, nombre: Python, area: programacion, evidencia: Proyectos ficticios, nivel: avanzado}
+  - {id: react, nombre: React, area: web, evidencia: Panel ficticio, nivel: intermedio}
+  - {id: express, nombre: Express, area: web, evidencia: API ficticia, nivel: intermedio}
+  - {id: sql, nombre: SQL, area: bases_de_datos, evidencia: Uso ficticio, nivel: basico}
+experiencia:
+  - id: exp-dev
+    nombre: Desarrolladora en Alfa
+    puesto: Desarrolladora
+    empresa: Alfa Ficticia
+    desde: 2024-01
+    hasta: ""
+    evidencia: Contrato ficticio
+    etiquetas: [desarrollo]
+    tareas:
+      - Tarea ficticia uno.
+      - Tarea ficticia dos.
+      - Tarea ficticia tres.
+  - id: exp-almacen
+    nombre: Mozo de almacén en Beta
+    puesto: Mozo de almacén
+    empresa: Beta Logística Ficticia
+    desde: 2021-01
+    hasta: 2022-12
+    evidencia: Contrato ficticio
+    etiquetas: [operario]
+    tareas: [Preparación de pedidos., Carga de mercancía., Inventario ficticio.]
+proyectos:
+  - id: proy-panel
+    nombre: panel-ficticio
+    evidencia: Repositorio ficticio
+    descripcion: Descripción larga del panel.
+    tecnologias: [react]
+    anio: 2023
+    cv: {es: Panel corto., en: Short panel.}
+    carta: {es: Hice un panel ficticio., en: I built a fictional dashboard.}
+  - id: proy-api
+    nombre: api-ficticia
+    evidencia: Repositorio ficticio
+    descripcion: Descripción larga de la API.
+    tecnologias: [python, express]
+    anio: 2022
+    cv: {es: API corta., en: Short API.}
+    carta: {es: "Hice una API ficticia para {empresa}.", en: I built a fictional API.}
+  - id: proy-datos
+    nombre: datos-ficticio
+    evidencia: Repositorio ficticio
+    descripcion: Descripción larga de los datos.
+    tecnologias: [sql]
+    anio: 2025
+    carta: {es: Hice un análisis ficticio., en: I did a fictional analysis.}
+  - id: proy-viejo
+    nombre: viejo-ficticio
+    evidencia: Repositorio ficticio
+    descripcion: Descripción larga del viejo.
+    anio: 2019
+    cv: {es: Viejo corto., en: Short old.}
+formacion:
+  - {id: form-1, nombre: Grado ficticio, evidencia: Diploma, titulo: Grado ficticio, centro: Universidad Ficticia, anio: 2015}
+enfoques:
+  - id: desarrollo
+    nombre: Desarrollo de software
+    titular: Desarrolladora de software
+    palabras_clave: [desarrolladora, desarrollador, software]
+    contar_tecnologias: true
+    principales: [desarrollo]
+    secciones: [formacion, tecnologias, proyectos, experiencia, otras]
+  - id: operario
+    nombre: Operario y logística
+    palabras_clave: [almacén, mozo]
+    principales: [operario]
+    secciones: [experiencia, otras, formacion]
+    tecnologias: ninguna
+textos:
+  saludo: {es: "Hola, equipo de {empresa}:", en: "Dear {empresa} team,"}
+  saludo_sin_empresa: {es: "Hola:", en: "Hello,"}
+  apertura: {es: "Me presento al puesto de {puesto}.", en: "I am applying for the {puesto} role."}
+  cierre: {es: "Quedo a la espera.", en: "I look forward to hearing from you."}
+  despedida: {es: "Un saludo,", en: "Kind regards,"}
+  presentacion:
+    desarrollo: {es: "Soy desarrolladora ficticia.", en: "I am a fictional developer."}
+    operario: {es: "Tengo experiencia en almacén.", en: "I have warehouse experience."}
+  resumen:
+    desarrollo: {es: "Resumen ficticio de desarrollo.", en: "Fictional development summary."}

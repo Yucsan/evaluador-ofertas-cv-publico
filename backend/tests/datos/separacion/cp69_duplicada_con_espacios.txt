@@ -1,0 +1,13 @@
+=== EMPRESA: Brumaria ===
+Brumaria Tecnología busca una persona analista de datos para su equipo de Zaragoza.
+Requisitos: dos años de experiencia con SQL y Python, manejo de Power BI y nivel B1 de inglés.
+Se valorará experiencia con pandas y con modelos de previsión de demanda.
+Ofrecemos contrato indefinido, jornada intensiva los viernes y formación continua.
+
+=== EMPRESA: Brumaria ===
+Brumaria Tecnología busca  una
+persona analista de datos para su equipo de Zaragoza.
+Requisitos:   dos años de experiencia con SQL y Python, manejo de Power BI
+ y nivel B1 de inglés.
+Se valorará experiencia con pandas y con modelos de previsión de demanda.
+Ofrecemos contrato indefinido, jornada intensiva los viernes y formación continua.

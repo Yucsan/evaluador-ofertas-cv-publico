@@ -1,0 +1,13 @@
+# Configuración ficticia de prueba con todas las claves cambiadas.
+modelo = "modelo-ficticio:3b"
+comparacion = "llm"
+num_ctx = 4096
+num_predict = 1500
+max_caracteres_oferta = 12000
+max_intentos = 3
+umbral_verde = 75
+umbral_ambar = 40
+valor_parcial = 0.25
+max_huecos_verde = 0
+categorias_eliminatorias = ["idioma"]
+minimo_caracteres_oferta = 200

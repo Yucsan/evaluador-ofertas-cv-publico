@@ -1,0 +1,5 @@
+# CP-36: una evidencia de solo espacios cuenta como vacía.
+competencias:
+  - id: trabajo-equipo
+    nombre: Trabajo en equipo
+    evidencia: "   "

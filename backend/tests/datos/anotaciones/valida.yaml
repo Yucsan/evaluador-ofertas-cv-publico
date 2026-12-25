@@ -1,0 +1,26 @@
+archivo_ofertas: ofertas.txt
+ofertas:
+  - numero: 1
+    empresa: Ferrolán Sistemas
+    puesto: "Técnico/a de Soporte Informático"
+    requisitos:
+      # Mayúsculas, tildes y espacios distintos: cuenta igual que aparece().
+      - cita: "experiencia  minima de 2 años en soporte tecnico"
+        tipo: obligatorio
+        categoria: experiencia
+      - cita: "Windows Server"
+        tipo: obligatorio
+        categoria: tecnologia
+      - cita: "Carné de conducir B"
+        tipo: deseable
+        categoria: otro
+  - numero: 2
+    empresa: Quintavera Logística
+    puesto: "Analista de Datos junior"
+    requisitos:
+      - cita: "experiencia con Python y SQL"
+        tipo: obligatorio
+        categoria: tecnologia
+      - cita: "certificación PL-300"
+        tipo: deseable
+        categoria: certificacion

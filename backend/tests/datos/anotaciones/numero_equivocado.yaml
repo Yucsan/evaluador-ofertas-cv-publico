@@ -1,0 +1,21 @@
+archivo_ofertas: ofertas.txt
+ofertas:
+  - numero: 1
+    empresa: Ferrolán Sistemas
+    puesto: ""
+    requisitos: []
+  # No hay oferta 7 en el archivo.
+  - numero: 7
+    empresa: Quintavera Logística
+    puesto: ""
+    requisitos: []
+  # La oferta 3 está descartada por la separación (vacía).
+  - numero: 3
+    empresa: Ostrelia Digital
+    puesto: ""
+    requisitos: []
+  # Número repetido.
+  - numero: 1
+    empresa: Ferrolán Sistemas
+    puesto: ""
+    requisitos: []

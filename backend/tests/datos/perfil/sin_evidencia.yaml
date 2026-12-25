@@ -1,0 +1,13 @@
+# CP-36: el tercer elemento de tecnologias no tiene evidencia.
+tecnologias:
+  - id: python
+    nombre: Python
+    evidencia: Proyecto ficticio
+    nivel: avanzado
+  - id: sql
+    nombre: SQL
+    evidencia: Curso ficticio
+    nivel: intermedio
+  - id: docker
+    nombre: Docker
+    nivel: basico

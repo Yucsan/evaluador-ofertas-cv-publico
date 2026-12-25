@@ -1,0 +1,21 @@
+Machine Learning Engineer
+Quokka Robotics Imaginary Ltd.
+Remote
+Promoted
+Over 100 people clicked apply
+Easy Apply
+Your profile and resume are missing some required qualifications
+Show match details
+
+About the job
+Quokka Robotics Imaginary is looking for an engineer to build models for our fictional warehouse robots.
+
+Requirements:
+- Strong experience with PyTorch
+- Fluent English
+- Bachelor's degree in Computer Science or related field
+
+Nice to have:
+- AWS Certified Machine Learning
+
+Meet the hiring team

@@ -1,0 +1,50 @@
+Ofertas guardadas para la demo (todas inventadas). Esta línea se ignora.
+
+=== EMPRESA: Lumivex Analítica ===
+URL: https://empleo.lumivex.example/ofertas/1450?utm_source=boletin
+
+Lumivex Analítica busca una persona analista de datos junior para su equipo de Valencia.
+
+Funciones:
+- Preparar y limpiar conjuntos de datos de clientes del sector agroalimentario.
+- Construir informes y cuadros de mando.
+- Colaborar con el equipo de ciencia de datos en la validación de modelos.
+
+Requisitos:
+- Grado en Estadística, Matemáticas, Informática o similar.
+- Experiencia con Python (pandas) y SQL.
+- Nivel B2 de inglés.
+
+Se valorará:
+- Conocimientos de Power BI o Looker.
+- Experiencia con Git.
+
+Ofrecemos contrato indefinido, jornada intensiva los viernes y teletrabajo dos días por semana.
+
+=== EMPRESA: Brumaria Software ===
+URL: https://trabajo.example.org/brumaria/soporte-202
+
+Brumaria Software selecciona un perfil de técnico de soporte informático para su sede de Zaragoza.
+Funciones: atención a usuarios internos, instalación y mantenimiento de equipos, gestión de incidencias y mantenimiento de la red interna.
+Requisitos imprescindibles: ciclo formativo de grado superior en Sistemas Microinformáticos y Redes (o equivalente) y carné de conducir B.
+Se valorará experiencia con Linux, Active Directory y herramientas de inventario.
+Jornada completa de lunes a viernes. Incorporación inmediata.
+
+=== EMPRESA: Quelvia Logística ===
+URL: https://ofertas.quelvia.example/empleo/88
+
+Quelvia busca programador/a Python para su almacén de Sagunto. Experiencia mínima de dos años.
+
+=== EMPRESA: Tecnorrío Sistemas ===
+
+Tecnorrío Sistemas incorpora una persona desarrolladora backend para proyectos de administración electrónica.
+Tareas: desarrollo de servicios REST, mantenimiento de bases de datos PostgreSQL y despliegue con Docker.
+Requisitos: al menos tres años de experiencia con Python y Django, conocimientos de SQL y de control de versiones con Git.
+Se valorará experiencia con FastAPI, pruebas automatizadas y certificaciones de accesibilidad.
+Contrato indefinido, teletrabajo completo y 23 días laborables de vacaciones.
+
+=== EMPRESA: Lumivex Analítica ===
+URL: https://EMPLEO.lumivex.example/ofertas/1450/?utm_campaign=recordatorio
+
+Lumivex Analítica busca una persona analista de datos junior para su equipo de Valencia.
+(Misma oferta pegada otra vez desde otro enlace con parámetros de seguimiento.)

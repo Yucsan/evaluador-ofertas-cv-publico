@@ -1,0 +1,35 @@
+{
+  "Lumivex Analítica": {
+    "puesto": "analista de datos junior",
+    "requisitos": [
+      {"cita": "Grado en Estadística, Matemáticas, Informática o similar", "tipo": "obligatorio", "categoria": "formacion"},
+      {"cita": "Experiencia con Python (pandas) y SQL", "tipo": "obligatorio", "categoria": "tecnologia"},
+      {"cita": "Nivel B2 de inglés", "tipo": "obligatorio", "categoria": "idioma"},
+      {"cita": "Conocimientos de Power BI o Looker", "tipo": "deseable", "categoria": "tecnologia"},
+      {"cita": "Experiencia con Git", "tipo": "deseable", "categoria": "tecnologia"}
+    ]
+  },
+  "Brumaria Software": {
+    "puesto": "técnico de soporte informático",
+    "requisitos": [
+      {"cita": "ciclo formativo de grado superior en Sistemas Microinformáticos y Redes (o equivalente)", "tipo": "obligatorio", "categoria": "formacion"},
+      {"cita": "carné de conducir B", "tipo": "obligatorio", "categoria": "otro"},
+      {"cita": "experiencia con Linux, Active Directory y herramientas de inventario", "tipo": "deseable", "categoria": "tecnologia"}
+    ]
+  },
+  "Quelvia Logística": {
+    "puesto": "programador/a Python",
+    "requisitos": []
+  },
+  "Tecnorrío Sistemas": {
+    "puesto": "desarrolladora backend",
+    "requisitos": [
+      {"cita": "al menos tres años de experiencia con Python y Django", "tipo": "obligatorio", "categoria": "experiencia"},
+      {"cita": "conocimientos de SQL", "tipo": "obligatorio", "categoria": "tecnologia"},
+      {"cita": "control de versiones con Git", "tipo": "obligatorio", "categoria": "tecnologia"},
+      {"cita": "experiencia con FastAPI", "tipo": "deseable", "categoria": "tecnologia"},
+      {"cita": "pruebas automatizadas", "tipo": "deseable", "categoria": "otro"},
+      {"cita": "certificaciones de accesibilidad", "tipo": "deseable", "categoria": "certificacion"}
+    ]
+  }
+}

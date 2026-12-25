@@ -1,0 +1,110 @@
+# Perfil ficticio completo para el CV de D51 (T47). Datos inventados.
+contacto:
+  nombre: Marta Ejemplo Quiroga
+  email: marta@ejemplo.invalid
+  ciudad: Ciudad Ficticia
+  github: https://github.com/marta-ficticia
+  web: https://marta.ejemplo.invalid
+  en: {titular: Fictional developer, ciudad: Fictional City}
+tecnologias:
+  - {id: python, nombre: Python, area: programacion, evidencia: Proyectos ficticios, nivel: avanzado}
+  - {id: react, nombre: React, area: web, evidencia: Panel ficticio, nivel: intermedio}
+  - {id: sql, nombre: SQL, area: bases_de_datos, evidencia: Uso ficticio, nivel: basico}
+experiencia:
+  - id: exp-dev
+    nombre: Desarrolladora en Alfa
+    puesto: Desarrolladora
+    empresa: Alfa Ficticia
+    desde: 2024-01
+    evidencia: Contrato ficticio
+    etiquetas: [desarrollo]
+    tareas: [Tarea uno., Tarea dos., Tarea tres., Tarea cuatro.]
+    en:
+      puesto: Developer
+      tareas: [Task one., Task two., Task three., Task four.]
+  - id: exp-almacen
+    nombre: Mozo de almacén en Beta
+    puesto: Mozo de almacén
+    empresa: Beta Logística Ficticia
+    desde: 2021-01
+    hasta: 2022-12
+    evidencia: Contrato ficticio
+    etiquetas: [operario]
+    tareas: [Preparación de pedidos.]
+    en: {puesto: Warehouse assistant, tareas: [Order picking.]}
+proyectos:
+  - id: proy-1
+    nombre: uno-ficticio
+    evidencia: Repositorio ficticio
+    descripcion: Descripción larga uno.
+    tecnologias: [python]
+    url: https://github.com/marta-ficticia/uno
+    anio: 2025
+    cv: {es: [Uno A., Uno B., Uno C., Uno D.], en: [One A., One B., One C.]}
+    en: {nombre: one-fictional}
+  - id: proy-2
+    nombre: dos-ficticio
+    evidencia: Repositorio ficticio
+    descripcion: Descripción larga dos.
+    tecnologias: [react]
+    anio: 2024
+    cv: {es: [Dos A., Dos B., Dos C.], en: [Two A., Two B., Two C.]}
+    en: {nombre: two-fictional}
+  - id: proy-3
+    nombre: tres-ficticio
+    evidencia: Repositorio ficticio
+    descripcion: Descripción larga tres.
+    tecnologias: [sql]
+    anio: 2023
+    cv: {es: Tres en una línea., en: Three in one line.}
+    en: {nombre: three-fictional}
+  - id: proy-4
+    nombre: cuatro-ficticio
+    evidencia: Repositorio ficticio
+    descripcion: Descripción larga cuatro.
+    anio: 2022
+    cv: {es: [Cuatro A., Cuatro B., Cuatro C.], en: [Four A., Four B., Four C.]}
+    en: {nombre: four-fictional}
+  - id: proy-5
+    nombre: cinco-ficticio
+    evidencia: Repositorio ficticio
+    descripcion: Descripción larga cinco.
+    anio: 2021
+    cv: {es: [Cinco A., Cinco B., Cinco C.], en: [Five A., Five B., Five C.]}
+    en: {nombre: five-fictional}
+formacion:
+  - id: form-1
+    nombre: Grado ficticio
+    evidencia: Diploma
+    titulo: Grado ficticio
+    centro: Universidad Ficticia
+    anio: 2015
+    en: {titulo: Fictional degree}
+certificaciones:
+  - id: cert-1
+    nombre: Certificado ficticio
+    evidencia: Diploma
+    emisor: Academia Ficticia
+    anio: 2020
+    en: {nombre: Fictional certificate}
+idiomas:
+  - {id: id-es, nombre: Español, evidencia: Lengua materna, nivel: nativo, en: {nombre: Spanish, nivel: Native}}
+  - {id: id-en, nombre: Inglés, evidencia: Título ficticio, nivel: B2, en: {nombre: English}}
+competencias:
+  - {id: comp-1, nombre: Trabajo en equipo, evidencia: Proyectos, en: {nombre: Teamwork}}
+enfoques:
+  - id: desarrollo
+    nombre: Desarrollo de software
+    titular: Desarrolladora de software
+    en: {titular: Software developer}
+    palabras_clave: [desarrolladora, developer, software]
+    principales: [desarrollo]
+    secciones: [formacion, tecnologias, competencias, proyectos, experiencia, otras, certificaciones, idiomas]
+textos:
+  saludo: {es: "Hola, equipo de {empresa}:", en: "Dear {empresa} team,"}
+  saludo_sin_empresa: {es: "Hola:", en: "Hello,"}
+  apertura: {es: "Me presento al puesto de {puesto}.", en: "I am applying for the {puesto} role."}
+  cierre: {es: "Quedo a la espera.", en: "I look forward to hearing from you."}
+  despedida: {es: "Un saludo,", en: "Kind regards,"}
+  resumen:
+    desarrollo: {es: "Resumen ficticio.", en: "Fictional summary."}

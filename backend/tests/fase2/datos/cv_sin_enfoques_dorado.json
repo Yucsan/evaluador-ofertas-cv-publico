@@ -1,0 +1,121 @@
+{
+ "cv": {
+  "experiencia": [
+   "exp-almendral",
+   "exp-ferrovinto"
+  ],
+  "otras": [
+   "exp-reposicion"
+  ],
+  "proyectos": [
+   "proy-huerto",
+   "proy-final-dam"
+  ],
+  "tecnologias": [
+   "python",
+   "sql",
+   "git",
+   "linux",
+   "pandas",
+   "docker",
+   "fastapi"
+  ],
+  "formacion": [
+   "fp-dam"
+  ],
+  "certificaciones": [],
+  "idiomas": [
+   "espanol",
+   "ingles"
+  ],
+  "tareas": {
+   "exp-almendral": [
+    0,
+    1,
+    2
+   ],
+   "exp-ferrovinto": [
+    0,
+    1
+   ]
+  },
+  "compactos": [],
+  "avisos": []
+ },
+ "secciones": [
+  [
+   null,
+   "",
+   [
+    "Lucía Ferrer Ortega",
+    "Programadora junior de datos | Python · SQL",
+    "Valdeolmo | lucia.ferrer@ejemplo.invalid | +34 600 000 000 | https://linkedin.example/in/lucia-ferrer-ficticia | https://github.example/lucia-ferrer-ficticia"
+   ]
+  ],
+  [
+   null,
+   "Resumen profesional",
+   [
+    "Resumen ficticio."
+   ]
+  ],
+  [
+   "formacion",
+   "Formación",
+   [
+    "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma | IES Ficticio Río Claro | 2023"
+   ]
+  ],
+  [
+   "tecnologias",
+   "Competencias técnicas",
+   [
+    "Programación: Python",
+    "Desarrollo web: FastAPI",
+    "Bases de datos: SQL",
+    "Datos: pandas",
+    "Despliegue y herramientas: Git, Linux, Docker"
+   ]
+  ],
+  [
+   "proyectos",
+   "Proyectos",
+   [
+    "huerto-sensores | sep 2023 | https://github.example/lucia-ferrer-ficticia/huerto-sensores",
+    "Python, pandas",
+    "• Recogida y limpieza de lecturas de sensores de humedad de un huerto, con informes semanales.",
+    "Gestor de reservas del ciclo | 2023",
+    "FastAPI, Docker, SQL",
+    "• API REST de reservas desplegada con Docker Compose, con base de datos SQL."
+   ]
+  ],
+  [
+   "experiencia",
+   "Experiencia",
+   [
+    "Programador junior de datos | Almendral Datos | ene 2024 – actualidad",
+    "• Scripts de Python para cargar y limpiar datos de clientes",
+    "• Consultas SQL e informes semanales",
+    "• Mantenimiento del servidor Linux de pruebas",
+    "Desarrollador en prácticas | Ferrovinto Digital | mar 2023 – jun 2023",
+    "• Pruebas automatizadas de una aplicación interna",
+    "• Corrección de errores en formularios web"
+   ]
+  ],
+  [
+   "otras",
+   "Otras experiencias",
+   [
+    "Reponedora | Supermercados Ficticios del Valle | jun 2019 – sep 2019"
+   ]
+  ],
+  [
+   "idiomas",
+   "Idiomas",
+   [
+    "Español | nativo",
+    "Inglés | B1"
+   ]
+  ]
+ ]
+}

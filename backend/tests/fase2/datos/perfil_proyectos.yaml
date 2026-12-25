@@ -1,0 +1,17 @@
+# Perfil ficticio con contacto y proyectos (T16).
+contacto:
+  nombre: Marta Ejemplo Quiroga
+  email: marta@ejemplo.invalid
+tecnologias:
+  - id: python
+    nombre: Python
+    evidencia: Proyecto ficticio
+    nivel: avanzado
+proyectos:
+  - id: proy-uno
+    nombre: Panel de pruebas
+    alias: [panel-pruebas]
+    evidencia: Repositorio ficticio
+    descripcion: Panel interno de ejemplo.
+    tecnologias: [python]
+    anio: 2024

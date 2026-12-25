@@ -1,0 +1,2 @@
+# Configuración ficticia de prueba (CP-59): solo cambia el umbral del verde.
+umbral_verde = 70

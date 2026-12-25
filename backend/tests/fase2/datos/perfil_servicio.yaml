@@ -1,0 +1,41 @@
+# Perfil ficticio para los tests del almacén, las decisiones y el servicio (T25). Datos inventados.
+contacto:
+  nombre: Marta Ejemplo Quiroga
+  email: marta@ejemplo.invalid
+  ciudad: Ciudad Ficticia
+tecnologias:
+  - id: python
+    nombre: Python
+    evidencia: Proyectos ficticios con Python
+    nivel: avanzado
+  - id: java
+    nombre: Java
+    evidencia: Prácticas ficticias con Java
+    nivel: intermedio
+  - id: sql
+    nombre: SQL
+    evidencia: Uso ficticio de SQL
+    nivel: basico
+experiencia:
+  - id: exp-alfa
+    nombre: Desarrolladora en Alfa
+    puesto: Desarrolladora
+    empresa: Alfa Ficticia
+    desde: 2024-01
+    hasta: ""
+    evidencia: Contrato ficticio
+    tareas:
+      - Mantenimiento de informes internos.
+      - Scripts en Python para validar datos.
+formacion:
+  - id: form-1
+    nombre: Grado ficticio
+    evidencia: Diploma ficticio
+    titulo: Grado ficticio en Informática
+    centro: Universidad Ficticia
+    anio: 2015
+idiomas:
+  - id: ingles
+    nombre: Inglés
+    evidencia: Certificado ficticio
+    nivel: B2

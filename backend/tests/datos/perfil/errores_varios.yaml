@@ -1,0 +1,16 @@
+# Varios errores a la vez: id con mayúsculas, fecha mal escrita y sección desconocida.
+tecnologias:
+  - id: Python
+    nombre: Python
+    evidencia: Proyecto ficticio
+    nivel: avanzado
+experiencia:
+  - id: exp-uno
+    nombre: Desarrollo
+    evidencia: Contrato ficticio
+    puesto: Programador
+    empresa: Empresa Ficticia
+    desde: 03/2023
+    tareas: []
+aficiones:
+  - id: aficion

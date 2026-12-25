@@ -1,0 +1,3 @@
+Desarrollador Python en Nubaria Datos.
+
+Requisitos: experiencia con APIs y SQL.

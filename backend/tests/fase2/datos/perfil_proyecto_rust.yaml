@@ -1,0 +1,12 @@
+tecnologias:
+  - id: python
+    nombre: Python
+    evidencia: Proyecto ficticio
+    nivel: avanzado
+proyectos:
+  - id: proy-uno
+    nombre: Panel de pruebas
+    evidencia: Repositorio ficticio
+    descripcion: Panel interno de ejemplo.
+    tecnologias: [python, rust]
+    anio: 2024

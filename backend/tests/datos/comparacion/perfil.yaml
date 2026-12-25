@@ -1,0 +1,47 @@
+# Perfil ficticio para los tests de la comparación (T10). Ningún dato es real:
+# las empresas, los centros y los certificados son inventados.
+tecnologias:
+  - id: python
+    nombre: Python
+    alias: [python3, Py]
+    evidencia: Proyecto personal "inventario-huerta" (repositorio de ejemplo)
+    nivel: avanzado
+    anios: 2
+  - id: go
+    nombre: Go
+    evidencia: Microservicio de prácticas en Empresa Ficticia Tres
+    nivel: basico
+    anios: 1
+  - id: java
+    nombre: Java
+    evidencia: Módulo de Programación del ciclo formativo
+    nivel: intermedio
+    anios: 4
+  - id: sql
+    nombre: SQL
+    evidencia: Módulo de Bases de Datos del ciclo formativo
+    nivel: intermedio
+experiencia:
+  - id: exp-soporte
+    nombre: Soporte técnico
+    evidencia: Contrato actual en Empresa Ficticia Cuatro
+    puesto: Técnico de soporte
+    empresa: Empresa Ficticia Cuatro
+    desde: 2025-01
+    hasta:
+    tareas:
+      - Atención a usuarios internos
+idiomas:
+  - id: ingles
+    nombre: Inglés
+    alias: [English]
+    evidencia: Certificado B1 de una escuela ficticia
+    nivel: B1
+  - id: espanol
+    nombre: Español
+    evidencia: Lengua materna
+    nivel: nativo
+competencias:
+  - id: carne-b
+    nombre: Carné de conducir B
+    evidencia: Permiso de conducir en vigor

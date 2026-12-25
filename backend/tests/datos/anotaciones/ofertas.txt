@@ -1,0 +1,25 @@
+Ofertas ficticias para los tests de anotaciones (T05). Empresas inventadas.
+
+=== EMPRESA: Ferrolán Sistemas ===
+URL: https://empleo.ferrolan.example/ofertas/301
+
+Ferrolán Sistemas busca un Técnico/a de Soporte Informático para su oficina de Logroño.
+Funciones: atención a usuarios, mantenimiento de equipos y gestión de incidencias.
+Requisitos:
+- Experiencia mínima de 2 años en soporte técnico.
+- Ciclo formativo de grado superior en Sistemas Microinformáticos y Redes.
+- Conocimientos de Windows Server y Active Directory.
+Se valorará:
+- Nivel B1 de inglés.
+- Carné de conducir B.
+
+=== EMPRESA: Quintavera Logística ===
+
+Quintavera Logística selecciona una persona Analista de Datos junior para su sede de Huesca.
+Tareas: preparar informes semanales, mantener cuadros de mando y revisar la calidad de los datos de almacén.
+Requisitos imprescindibles: experiencia con Python y SQL; grado en Estadística o Matemáticas.
+Valorable: conocimientos de Power BI y certificación PL-300.
+Ofrecemos jornada continua y teletrabajo parcial.
+
+=== EMPRESA: Ostrelia Digital ===
+

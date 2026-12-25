@@ -1,0 +1,12 @@
+archivo_ofertas: ofertas.txt
+ofertas:
+  - numero: 1
+    # Mayúsculas y tildes distintas: se acepta.
+    empresa: FERROLAN sistemas
+    puesto: ""
+    requisitos: []
+  - numero: 2
+    # Es la empresa de la oferta 1.
+    empresa: Ferrolán Sistemas
+    puesto: ""
+    requisitos: []

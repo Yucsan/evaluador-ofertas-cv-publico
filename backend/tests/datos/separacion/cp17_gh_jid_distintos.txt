@@ -1,0 +1,13 @@
+=== EMPRESA: Acme ===
+URL: https://boards.reclutador.example/acme/jobs?gh_jid=111
+Acme Soluciones busca una persona desarrolladora backend para su oficina de Valencia.
+Requisitos: tres años de experiencia con Python, conocimientos de SQL y Docker, y nivel B2 de inglés.
+Se valorará experiencia con Django y con pruebas automatizadas.
+Ofrecemos contrato indefinido, horario flexible y teletrabajo dos días por semana.
+
+=== EMPRESA: Acme ===
+URL: https://boards.reclutador.example/acme/jobs?gh_jid=222
+Acme Soluciones busca una persona desarrolladora backend para su oficina de Castellón.
+Requisitos: tres años de experiencia con Python, conocimientos de SQL y Docker, y nivel B2 de inglés.
+Se valorará experiencia con Django y con pruebas automatizadas.
+Ofrecemos contrato indefinido, horario flexible y teletrabajo dos días por semana.

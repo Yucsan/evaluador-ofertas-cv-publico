@@ -1,0 +1,12 @@
+# CP-37: el id "python" está en dos secciones distintas.
+tecnologias:
+  - id: python
+    nombre: Python
+    evidencia: Proyecto ficticio
+    nivel: avanzado
+certificaciones:
+  - id: python
+    nombre: Certificado de Python
+    evidencia: Certificado ficticio
+    emisor: Academia Ficticia
+    anio: 2023
