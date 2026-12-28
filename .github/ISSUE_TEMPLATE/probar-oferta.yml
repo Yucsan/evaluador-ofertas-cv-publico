@@ -11,6 +11,6 @@ body:
     id: oferta
     attributes:
       label: Texto de la oferta
-      description: Una sola oferta, entre 100 y 6000 caracteres.
+      description: Una sola oferta, entre 100 y 12000 caracteres.
     validations:
       required: true

@@ -27,6 +27,6 @@ def test_texto_ajeno_sin_menciones_enlaces_ni_html():
 
 def test_fuera_de_longitud_no_llama_al_modelo():
     llm = LLMFalso([])
-    respuesta = probar_issue.responder("x" * 10_000, llm, Config(), None, date(2026, 12, 25))
+    respuesta = probar_issue.responder("x" * 20_000, llm, Config(), None, date(2026, 12, 25))
     assert respuesta.startswith("No he evaluado nada")
     assert llm.llamadas == 0

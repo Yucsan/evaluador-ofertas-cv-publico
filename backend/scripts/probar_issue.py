@@ -21,7 +21,7 @@ from evaluador.semaforo import huecos, parciales
 
 PERFIL = Path(__file__).resolve().parents[2] / "data" / "ejemplos" / "perfil_ejemplo.yaml"
 TITULO_CAMPO = "### Texto de la oferta"
-MINIMO, MAXIMO = 100, 6000
+MINIMO, MAXIMO = 100, 12000
 ANCHO_CERO = chr(0x200B)  # rompe menciones y enlaces sin que se vea
 AVISO = (
     "_Comparada con un perfil **inventado** ([perfil_ejemplo.yaml](../blob/main/data/ejemplos/perfil_ejemplo.yaml)), "

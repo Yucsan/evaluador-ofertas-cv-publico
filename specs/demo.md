@@ -14,6 +14,6 @@ Dos formas de ver el evaluador sin instalarlo. Solo datos ficticios.
 ## Prueba con una oferta propia (issue)
 
 - Una issue con título `[demo]…` lanza `probar-oferta.yml`, que comenta el semáforo y cierra la issue.
-- El texto es de un desconocido: entre 100 y 6000 caracteres, una sola oferta, solo en una variable de entorno,
+- El texto es de un desconocido: entre 100 y 12000 caracteres, una sola oferta, solo en una variable de entorno,
   y lo que se cita en el comentario va sin menciones, enlaces ni HTML.
 - El flujo solo puede leer el código y escribir en issues. No genera cartas.
